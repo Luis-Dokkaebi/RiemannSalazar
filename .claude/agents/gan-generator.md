@@ -1,0 +1,1 @@
+../../ecc/agents/gan-generator.md

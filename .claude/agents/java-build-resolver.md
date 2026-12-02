@@ -1,0 +1,1 @@
+../../ecc/agents/java-build-resolver.md

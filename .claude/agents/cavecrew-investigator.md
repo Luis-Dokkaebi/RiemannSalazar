@@ -1,0 +1,1 @@
+../../agents/cavecrew-investigator.md

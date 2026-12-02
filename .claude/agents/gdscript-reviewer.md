@@ -1,0 +1,1 @@
+../../ecc/agents/gdscript-reviewer.md
