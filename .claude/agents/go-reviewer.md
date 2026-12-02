@@ -1,0 +1,1 @@
+../../ecc/agents/go-reviewer.md

@@ -1,0 +1,1 @@
+../../ecc/agents/go-build-resolver.md

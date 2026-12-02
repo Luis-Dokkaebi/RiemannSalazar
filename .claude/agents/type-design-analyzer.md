@@ -1,0 +1,1 @@
+../../ecc/agents/type-design-analyzer.md

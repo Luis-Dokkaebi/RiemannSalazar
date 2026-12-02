@@ -1,0 +1,1 @@
+../../ecc/agents/harmonyos-app-resolver.md
