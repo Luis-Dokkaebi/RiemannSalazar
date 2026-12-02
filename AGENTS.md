@@ -27,6 +27,7 @@ Why it is built this way: [`docs/WHY.md`](docs/WHY.md). How it works:
 | `evals/`, `benchmarks/`, `tests/` | Three-arm skill evals, API benchmarks, repository tests |
 | `deploy/`, `Dockerfile` | Shared proxy deployment (Kubernetes, ECS) and its image |
 | `docs/` | Technical manual, published benchmark write-ups, release notes |
+| `ecc/` | Imported ECC plugin (agents, skills, commands, hooks, rules, MCP configs, scripts, tests); its own `CLAUDE.md`/`AGENTS.md` apply inside. Listed as the `ecc` plugin in `.claude-plugin/marketplace.json` |
 
 Folders with their own `AGENTS.md`: `engine/`, `proxy/`, `mcp/`, `mem/`,
 `shrink/`, `browse/`, `extension/`, `integrations/`, `packages/cli/`,

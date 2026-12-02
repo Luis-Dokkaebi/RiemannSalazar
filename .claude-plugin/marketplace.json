@@ -12,6 +12,12 @@
       "description": "Talk like caveman. Cut filler. Keep technical details explicit.",
       "source": "./",
       "category": "productivity"
+    },
+    {
+      "name": "ecc",
+      "description": "ECC: agents, skills, commands, hooks, rules, and MCP configurations for engineering workflows.",
+      "source": "./ecc",
+      "category": "development"
     }
   ]
 }

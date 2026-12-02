@@ -33,5 +33,5 @@ jobs:
           node-version: 24
       - run: |
           mapfile -t files < <(git ls-files '*README.md' INSTALL.md SECURITY.md LICENSING.md 'docs/technical/*.md' \
-            packages/middleware/typescript/CHANGELOG.md packages/middleware/python/CHANGELOG.md)
+            packages/middleware/typescript/CHANGELOG.md packages/middleware/python/CHANGELOG.md ':(exclude)ecc/**')
           node .github/scripts/check-doc-links.mjs "${files[@]}"
