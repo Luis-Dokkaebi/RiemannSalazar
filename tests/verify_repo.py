@@ -601,6 +601,8 @@ def verify_python_text_io_encoding() -> None:
         "packages/create-caveman-agent/",
         "browse/",
         "plugins/",
+        # Imported ECC plugin; it keeps its own conventions and test suite.
+        "ecc/",
     )
 
     offenders: list[str] = []
@@ -995,6 +997,8 @@ def verify_license_boundaries() -> None:
     license_files = [
         p for p in tracked
         if re.fullmatch(r"LICENSE(\.[^/]+)?", Path(p).name) and "vendor" not in Path(p).parts
+        # ecc/ is the imported MIT-licensed ECC plugin and keeps its own licenses.
+        and not p.startswith("ecc/")
     ]
     checked = license_files
     mismatched = sorted(p for p in checked if (ROOT / p).read_bytes().replace(b"\r\n", b"\n") != apache)
@@ -1006,6 +1010,8 @@ def verify_license_boundaries() -> None:
     for p in tracked:
         name = Path(p).name
         if name not in {"package.json", "plugin.json", "pyproject.toml"}:
+            continue
+        if p.startswith("ecc/"):  # imported MIT-licensed ECC plugin
             continue
         text = (ROOT / p).read_text(encoding="utf-8")
         if name == "pyproject.toml":
@@ -1119,6 +1125,8 @@ def verify_release_metadata() -> None:
     for p in sorted(filter(None, tracked)):
         directory = Path(p).parent.as_posix()
         if directory in unpublished or {"node_modules", "fixtures", "testdata", "tests"} & set(Path(p).parts):
+            continue
+        if p.startswith("ecc/"):  # imported ECC plugin; not published from here
             continue
         if Path(p).name == "package.json":
             manifest = read_json(ROOT / p)

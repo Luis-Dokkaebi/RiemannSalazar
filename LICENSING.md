@@ -59,6 +59,9 @@ exception) fonts. The upstream MIT and font notices are preserved in
 
 `browse/` links MIT-licensed chromedp modules; see `browse/NOTICE`.
 
+`ecc/` is the imported ECC plugin, MIT-licensed by its authors; its own
+`ecc/LICENSE` and the per-skill license files under it apply to that folder.
+
 The runtime binaries and container image link third-party Go modules (MIT,
 BSD-3-Clause, Apache-2.0); every binary release ships their license texts as
 `THIRD_PARTY_GO_LICENSES.tar.gz`, and the image under `/licenses/third_party/`.
