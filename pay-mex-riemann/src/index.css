@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-portal: #4ade80;
+  --color-portal-dim: #166534;
+  --color-electric: #38bdf8;
+  --color-void: #030712;
+  --color-lab: #0b1220;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html { color-scheme: dark; }
+body {
+  background:
+    radial-gradient(ellipse at 15% -10%, rgba(74, 222, 128, 0.14), transparent 45%),
+    radial-gradient(ellipse at 110% 10%, rgba(56, 189, 248, 0.12), transparent 40%),
+    #030712;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* Rejilla de laboratorio */
+.lab-grid {
+  background-image:
+    linear-gradient(rgba(74, 222, 128, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(74, 222, 128, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.portal-ring {
+  background: conic-gradient(from 0deg, #4ade80, #38bdf8, #a3e635, #4ade80);
+  animation: spin 9s linear infinite;
+  filter: blur(1px);
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .portal-ring { animation: none; } }
+
+.glow { box-shadow: 0 0 0 1px rgba(74, 222, 128, 0.25), 0 0 28px -6px rgba(74, 222, 128, 0.35); }
+.glow-cyan { box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25), 0 0 28px -6px rgba(56, 189, 248, 0.35); }
+
+.katex { font-size: 1.08em; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.4rem 0; }
+
+pre.lean { tab-size: 2; }
+.tok-kw { color: #38bdf8; font-weight: 600; }
+.tok-cm { color: #6b7280; font-style: italic; }
+.tok-ty { color: #4ade80; }
+.tok-sym { color: #facc15; }
